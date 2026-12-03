@@ -37,7 +37,7 @@ The analysis includes KPI cards, campaign performance, conversion tracking, chan
 
 ## 7. Key KPIs
 
-The following values were verified in the dashboard review. The Total Leads card is excluded because its value conflicts with the status breakdown and requires further validation.
+The dashboard reports the following KPI values.
 
 | KPI | Value |
 |---|---:|
